@@ -54,7 +54,7 @@ Application under test: [TotalShiftLeft Demo](https://demo.totalshiftleft.ai/ui)
 - **Custom Playwright Fixtures:** Reusable request payloads through custom fixtures
 - **Template Parameterization:** Runtime test data for dynamic request payloads
 - **XML Response Deserialization:** XML response parsing using `fast-xml-parser`
-- **Test Reporting:** Detailed reports using Playwright's built-in reporting
+- **Test Reporting:** Detailed reports using Playwright's built-in reporting 
 - **Logging:** Structured logging using Playwright's built-in capabilities
 - Test execution control through **Playwright parameters**
 - **GitHub Actions CI:** Two workflows for automated test execution — one manually triggered and one triggered on Pull Requests
@@ -70,7 +70,7 @@ maintainability, reusability, and separation of concerns.
 
 | Component | Purpose |
 |-------------------|---------|
-| Service | Encapsulates API endpoints and HTTP operations for each resource |
+| Service | Encapsulates API endpoints and HTTP operations for each resource | 
 | Payload | Provides reusable SOAP request templates with placeholders |
 | Fixtures | Provides ready-to-use payloads passed as parameters directly into each test|
 | Test Data | Contains scenario-specific input data used to populate request templates |
